@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Actions | Avarice</title><link rel="canonical" href="https://pranavsuby.com/Avarice/Documentation/themes/reference/actions/"/><link rel="sitemap" href="/Avarice/Documentation/sitemap-index.xml"/><link rel="shortcut icon" href="/Avarice/Documentation/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Actions"/><meta property="og:type" content="article"/><meta property="og:url" content="https://pranavsuby.com/Avarice/Documentation/themes/reference/actions/"/><meta property="og:locale" content="en"/><meta property="og:description" content="The only way a theme changes data: name an action on a tap (act) or call act() inside on(). Ids come from data."/><meta property="og:site_name" content="Avarice"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="The only way a theme changes data: name an action on a tap (act) or call act() inside on(). Ids come from data."/><script>
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Actions | Avarice</title><link rel="canonical" href="https://pranavsuby.com/Avarice/Documentation/themes/reference/actions/"/><link rel="sitemap" href="/Avarice/Documentation/sitemap-index.xml"/><link rel="shortcut icon" href="/Avarice/Documentation/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Actions"/><meta property="og:type" content="article"/><meta property="og:url" content="https://pranavsuby.com/Avarice/Documentation/themes/reference/actions/"/><meta property="og:locale" content="en"/><meta property="og:description" content="Actions are the only way a theme can change the user's data."/><meta property="og:site_name" content="Avarice"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Actions are the only way a theme can change the user's data."/><script>
 	(() => {
 		const storedTheme =
 			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
@@ -56,9 +56,9 @@
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
 	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#categorise" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>categorise</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#confirm" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>confirm</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#file" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>file</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#goal" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>goal</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#add" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>add</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#open" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>open</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/Avarice/Documentation/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#categorise" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>categorise</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#confirm" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>confirm</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#file" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>file</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#goal" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>goal</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#add" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>add</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#open" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>open</span></a></li></ul></nav></starlight-toc><script type="module" src="/Avarice/Documentation/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Actions</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><!-- Generated from apps/mobile/src/skins/reference/entries.ts. Edit there, then npm run docs. -->
-<p>The only way a theme changes data: name an action on a tap (act) or call act() inside on(). Ids come from data.</p>
+<p>Actions are the only way a theme can change the user’s data. You can attach one to a box with act, or call act() from inside on() in a code screen. The ids an action needs come from data.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="categorise">categorise</h2><a class="sl-anchor-link" href="#categorise"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “categorise”</span></a></div>
-<p>File a purchase under a category, as the Inbox does.</p>
+<p>Files a purchase under a category, in the same way as the Inbox.</p>
 <table>
 <thead>
 <tr>
@@ -73,18 +73,18 @@
 <td><code dir="auto">txn</code></td>
 <td><code dir="auto">integer 1–9007199254740991</code></td>
 <td>required</td>
-<td>Transaction id.</td>
+<td>The id of the transaction.</td>
 </tr>
 <tr>
 <td><code dir="auto">category</code></td>
 <td><code dir="auto">integer 1–9007199254740991</code></td>
 <td>required</td>
-<td>Category id.</td>
+<td>The id of the category.</td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h2"><h2 id="confirm">confirm</h2><a class="sl-anchor-link" href="#confirm"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “confirm”</span></a></div>
-<p>Confirm a purchase’s category as it is.</p>
+<p>Confirms the category a purchase already has.</p>
 <table>
 <thead>
 <tr>
@@ -99,12 +99,12 @@
 <td><code dir="auto">txn</code></td>
 <td><code dir="auto">integer 1–9007199254740991</code></td>
 <td>required</td>
-<td>Transaction id.</td>
+<td>The id of the transaction.</td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h2"><h2 id="file">file</h2><a class="sl-anchor-link" href="#file"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “file”</span></a></div>
-<p>File many purchases under one category. The app asks first.</p>
+<p>Files several purchases under one category, after asking the user.</p>
 <table>
 <thead>
 <tr>
@@ -119,19 +119,19 @@
 <td><code dir="auto">txns</code></td>
 <td><code dir="auto">integer 1–9007199254740991[] ≤200</code></td>
 <td>required</td>
-<td>Transaction ids.</td>
+<td>The ids of the transactions.</td>
 </tr>
 <tr>
 <td><code dir="auto">category</code></td>
 <td><code dir="auto">integer 1–9007199254740991</code></td>
 <td>required</td>
-<td>Category id.</td>
+<td>The id of the category.</td>
 </tr>
 </tbody>
 </table>
 <div class="expressive-code"><link rel="stylesheet" href="/Avarice/Documentation/_astro/ec.w36nc.css"><script type="module" src="/Avarice/Documentation/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="json"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"do"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">file</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"txns"</span><span style="--0:#D6DEEB;--1:#403F53">: [</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#F78C6C;--1:#AA0982">103</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#F78C6C;--1:#AA0982">104</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">],</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"category"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">3</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{  &quot;do&quot;: &quot;file&quot;,  &quot;txns&quot;: [    103,    104  ],  &quot;category&quot;: 3}"><div></div></button></div></figure></div>
 <div class="sl-heading-wrapper level-h2"><h2 id="goal">goal</h2><a class="sl-anchor-link" href="#goal"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “goal”</span></a></div>
-<p>Make a savings goal. The app asks first.</p>
+<p>Creates a savings goal, after asking the user.</p>
 <table>
 <thead>
 <tr>
@@ -146,24 +146,24 @@
 <td><code dir="auto">name</code></td>
 <td><code dir="auto">text ≤40</code></td>
 <td>required</td>
-<td></td>
+<td>The goal’s name.</td>
 </tr>
 <tr>
 <td><code dir="auto">target</code></td>
 <td><code dir="auto">integer 1–100000000000 cents</code></td>
 <td>required</td>
-<td></td>
+<td>The amount to save.</td>
 </tr>
 <tr>
 <td><code dir="auto">accounts</code></td>
 <td><code dir="auto">integer 1–9007199254740991[] ≤10</code></td>
 <td></td>
-<td>Savings or checking accounts whose balance counts toward it.</td>
+<td>The savings or checking accounts whose balances count toward the goal.</td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h2"><h2 id="add">add</h2><a class="sl-anchor-link" href="#add"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “add”</span></a></div>
-<p>Put money toward a save goal by hand. Bookkeeping, not a transfer. The app asks first.</p>
+<p>Records money set aside for a savings goal, after asking the user. This is bookkeeping only and doesn’t move any money.</p>
 <table>
 <thead>
 <tr>
@@ -178,18 +178,18 @@
 <td><code dir="auto">goal</code></td>
 <td><code dir="auto">integer 1–9007199254740991</code></td>
 <td>required</td>
-<td>Goal id.</td>
+<td>The id of the goal.</td>
 </tr>
 <tr>
 <td><code dir="auto">amount</code></td>
 <td><code dir="auto">integer 1–100000000000 cents</code></td>
 <td>required</td>
-<td></td>
+<td>The amount to record.</td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h2"><h2 id="open">open</h2><a class="sl-anchor-link" href="#open"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “open”</span></a></div>
-<p>Open a screen.</p>
+<p>Opens a screen.</p>
 <table>
 <thead>
 <tr>
@@ -204,7 +204,7 @@
 <td><code dir="auto">link</code></td>
 <td><code dir="auto">Link</code></td>
 <td>required</td>
-<td></td>
+<td>The screen to open.</td>
 </tr>
 </tbody>
 </table>
