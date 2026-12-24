@@ -1,0 +1,1081 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Free layout | Avara</title><link rel="canonical" href="https://pranavsuby.com/Avara/Documentation/themes/reference/free/"/><link rel="sitemap" href="/Avara/Documentation/sitemap-index.xml"/><link rel="shortcut icon" href="/Avara/Documentation/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Free layout"/><meta property="og:type" content="article"/><meta property="og:url" content="https://pranavsuby.com/Avara/Documentation/themes/reference/free/"/><meta property="og:locale" content="en"/><meta property="og:description" content="Free layout nodes are laid out with flexbox, as in React Native."/><meta property="og:site_name" content="Avara"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Free layout nodes are laid out with flexbox, as in React Native."/><script>
+	(() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+	})();
+</script><link rel="stylesheet" href="/Avara/Documentation/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/Avara/Documentation/_astro/common.BUyg6xJx.css"><script type="module" src="/Avara/Documentation/_astro/page.cNngjUgL.js"></script></head><body data-astro-cid-g5ptsecz><a class="sl-skip-link" href="#_top" data-astro-cid-qb7clj6f>Skip to content</a><div class="page sl-flex" data-astro-cid-yntsjkba><header class="header" data-astro-cid-yntsjkba><div class="header" data-astro-cid-by6fddyj><div class="title-wrapper sl-flex" data-astro-cid-by6fddyj><a href="/Avara/Documentation/" class="site-title sl-flex" data-astro-cid-6rvad3va><span translate="no" data-astro-cid-6rvad3va>Avara</span></a></div><div class="sl-flex print:hidden" data-astro-cid-by6fddyj><site-search data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}" data-astro-cid-b5kgnn7o="true"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" data-astro-cid-b5kgnn7o><svg data-astro-cid-b5kgnn7o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block" aria-hidden="true" data-astro-cid-b5kgnn7o>Search</span><kbd class="sl-hidden md:sl-flex" style="display: none" data-astro-cid-b5kgnn7o><kbd data-astro-cid-b5kgnn7o>Ctrl</kbd><kbd data-astro-cid-b5kgnn7o>K</kbd></kbd></button><dialog style="padding: 0" aria-label="Search" data-astro-cid-b5kgnn7o><div class="dialog-frame sl-flex" data-astro-cid-b5kgnn7o><button data-close-modal class="sl-flex md:sl-hidden" data-astro-cid-b5kgnn7o>Cancel</button><div class="search-container" data-astro-cid-b5kgnn7o><div id="starlight__search" data-astro-cid-b5kgnn7o></div></div></div></dialog></site-search><script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script><script type="module" src="/Avara/Documentation/_astro/Search.astro_astro_type_script_index_0_lang.C_eHckHW.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Main" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menu</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="032mhkf" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Themes</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Overview</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/code-screens/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Code screens</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/web-screens/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Web screens</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Locks</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/locks/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Writing a lock</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Reference</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="2"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/theme/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>The theme document</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/screens/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>App screens</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/nodes/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Ready-made nodes</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/parts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Parts</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/reports/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Report parts</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/free/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Free layout</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/actions/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Actions</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/data/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Data</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/metrics/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Metrics and lists</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Avara/Documentation/themes/reference/types/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Types</span></a></li></ul></details></li></ul><script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Select theme</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dark</option><option value="light" data-astro-cid-2z5xp7gb>Light</option><option value="auto" selected data-astro-cid-2z5xp7gb>Auto</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#box" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>box</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#label" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>label</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#art" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>art</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#scroll" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>scroll</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#field" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>field</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/Avara/Documentation/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#box" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>box</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#label" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>label</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#art" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>art</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#scroll" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>scroll</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#field" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>field</span></a></li></ul></nav></starlight-toc><script type="module" src="/Avara/Documentation/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Free layout</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><!-- Generated from apps/mobile/src/skins/reference/entries.ts. Edit there, then npm run docs. -->
+<p>Free layout nodes are laid out with flexbox, as in React Native. The app doesn’t check their sizes or alignment, so test them with long names, the largest text size and dark mode.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="box">box</h2><a class="sl-anchor-link" href="#box"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “box”</span></a></div>
+<p>A container that lays out its children.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">style</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>The box’s layout and appearance.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.dir</code></td>
+<td><code dir="auto">"column" | "row"</code></td>
+<td><code dir="auto">"column"</code></td>
+<td>Whether children are laid out in a column or in a row.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.align</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "stretch"</code></td>
+<td></td>
+<td>How children are aligned on the cross axis. Rows default to “center” and columns to “stretch”.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.justify</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "between" | "around" | "evenly"</code></td>
+<td></td>
+<td>How children are spaced along the main axis.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.wrap</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, children that don’t fit move onto a new line.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.gap</code></td>
+<td><code dir="auto">0–200 points</code></td>
+<td></td>
+<td>The space between children.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.pad</code></td>
+<td><code dir="auto">Space</code></td>
+<td></td>
+<td>The space between the box’s edge and its children.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.margin</code></td>
+<td><code dir="auto">Space</code></td>
+<td></td>
+<td>The space outside the box’s edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.w</code></td>
+<td><code dir="auto">Size</code></td>
+<td></td>
+<td>The box’s width. If you leave it out, the box takes the width its contents and its parent give it.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.h</code></td>
+<td><code dir="auto">Size</code></td>
+<td></td>
+<td>The box’s height. If you leave it out, the box is as tall as its contents.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.minH</code></td>
+<td><code dir="auto">0–2000 points</code></td>
+<td></td>
+<td>The smallest height the box can have.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.maxW</code></td>
+<td><code dir="auto">0–2000 points</code></td>
+<td></td>
+<td>The largest width the box can have.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.flex</code></td>
+<td><code dir="auto">0–12</code></td>
+<td></td>
+<td>How much of the parent’s free space the box takes, relative to its siblings.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.aspect</code></td>
+<td><code dir="auto">0.05–20</code></td>
+<td></td>
+<td>The ratio of width to height.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.self</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "stretch"</code></td>
+<td></td>
+<td>Overrides the parent’s align setting for this box only.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.bg</code></td>
+<td><code dir="auto">Fill</code></td>
+<td></td>
+<td>The box’s background.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.radius</code></td>
+<td><code dir="auto">0–999 | [tl, tr, br, bl]</code></td>
+<td></td>
+<td>The corner radius; 999 turns the box into a pill or a circle.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>A border around the box.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border.w</code></td>
+<td><code dir="auto">0–20</code></td>
+<td>required</td>
+<td>The width of the border.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border.color</code></td>
+<td><code dir="auto">colour</code></td>
+<td>required</td>
+<td>The colour of the border.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>A shadow under the box.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.color</code></td>
+<td><code dir="auto">colour</code></td>
+<td></td>
+<td>The colour of the shadow.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.y</code></td>
+<td><code dir="auto">−40 to 40</code></td>
+<td></td>
+<td>How far below the box the shadow falls.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.blur</code></td>
+<td><code dir="auto">0–60</code></td>
+<td></td>
+<td>How soft the shadow’s edge is.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.opacity</code></td>
+<td><code dir="auto">0–1</code></td>
+<td></td>
+<td>How dark the shadow is, from 0 for invisible to 1 for solid.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.opacity</code></td>
+<td><code dir="auto">0–1</code></td>
+<td></td>
+<td>How opaque the box and its children are, from 0 for invisible to 1 for solid.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>Takes the box out of the normal flow and positions it over its parent.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.top</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s top edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.right</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s right edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.bottom</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s bottom edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.left</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s left edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.z</code></td>
+<td><code dir="auto">−10 to 10</code></td>
+<td></td>
+<td>The stacking order among overlapping boxes.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.clip</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, anything that extends past the box’s edges is hidden.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.rotate</code></td>
+<td><code dir="auto">−360 to 360 degrees</code></td>
+<td></td>
+<td>How far the box is turned, in degrees clockwise.</td>
+</tr>
+<tr>
+<td><code dir="auto">anim</code></td>
+<td><code dir="auto">Anim | Anim[] ≤4</code></td>
+<td></td>
+<td>Animations that play when it first appears, and again whenever their key changes.</td>
+</tr>
+<tr>
+<td><code dir="auto">children</code></td>
+<td><code dir="auto">Node[]</code></td>
+<td></td>
+<td>The nodes inside it.</td>
+</tr>
+<tr>
+<td><code dir="auto">link</code></td>
+<td><code dir="auto">Link</code></td>
+<td></td>
+<td>The screen to open when it’s tapped.</td>
+</tr>
+<tr>
+<td><code dir="auto">on</code></td>
+<td><code dir="auto">Event</code></td>
+<td></td>
+<td>In a code screen, tapping the box runs the code again with this event.</td>
+</tr>
+<tr>
+<td><code dir="auto">hold</code></td>
+<td><code dir="auto">Event</code></td>
+<td></td>
+<td>In a code screen, pressing and holding the box runs the code again with this event.</td>
+</tr>
+<tr>
+<td><code dir="auto">act</code></td>
+<td><code dir="auto">Action</code></td>
+<td></td>
+<td>The action the app performs when the box is tapped.</td>
+</tr>
+<tr>
+<td><code dir="auto">a11y</code></td>
+<td><code dir="auto">text ≤120</code></td>
+<td></td>
+<td>The text VoiceOver reads for it.</td>
+</tr>
+</tbody>
+</table>
+<div class="expressive-code"><link rel="stylesheet" href="/Avara/Documentation/_astro/ec.w36nc.css"><script type="module" src="/Avara/Documentation/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="json"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"type"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">box</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"style"</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"dir"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">row</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"align"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">center</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"gap"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">8</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"pad"</span><span style="--0:#D6DEEB;--1:#403F53">: [</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#F78C6C;--1:#AA0982">8</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#F78C6C;--1:#AA0982">12</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">],</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"bg"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">surface</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"radius"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">999</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">},</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"children"</span><span style="--0:#D6DEEB;--1:#403F53">: [</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#7FDBCA;--1:#096E72">"type"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">label</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#7FDBCA;--1:#096E72">"text"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">Coffee</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#7FDBCA;--1:#096E72">"style"</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#7FDBCA;--1:#096E72">"size"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">14</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#7FDBCA;--1:#096E72">"weight"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">600</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">      </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">]</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{  &quot;type&quot;: &quot;box&quot;,  &quot;style&quot;: {    &quot;dir&quot;: &quot;row&quot;,    &quot;align&quot;: &quot;center&quot;,    &quot;gap&quot;: 8,    &quot;pad&quot;: [      8,      12    ],    &quot;bg&quot;: &quot;surface&quot;,    &quot;radius&quot;: 999  },  &quot;children&quot;: [    {      &quot;type&quot;: &quot;label&quot;,      &quot;text&quot;: &quot;Coffee&quot;,      &quot;style&quot;: {        &quot;size&quot;: 14,        &quot;weight&quot;: 600      }    }  ]}"><div></div></button></div></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="label">label</h2><a class="sl-anchor-link" href="#label"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “label”</span></a></div>
+<p>A piece of text.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">text</code></td>
+<td><code dir="auto">Template</code></td>
+<td>required</td>
+<td>The text to show, which can include metrics in braces.</td>
+</tr>
+<tr>
+<td><code dir="auto">style</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>The text’s appearance.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.size</code></td>
+<td><code dir="auto">6–120 points</code></td>
+<td></td>
+<td>The size of the text.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.weight</code></td>
+<td><code dir="auto">400 | 500 | 600 | 700 | 800</code></td>
+<td></td>
+<td>How heavy the text is, from 400 for regular to 800 for extra bold.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.color</code></td>
+<td><code dir="auto">colour</code></td>
+<td></td>
+<td>The colour of the text.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.font</code></td>
+<td><code dir="auto">"theme" | "poster" | "system" | "rounded" | "serif" | "mono"</code></td>
+<td></td>
+<td>The typeface; “theme” uses the theme’s own font.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.align</code></td>
+<td><code dir="auto">"left" | "center" | "right"</code></td>
+<td></td>
+<td>How the text is aligned.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.italic</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, the text is set in italics.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.track</code></td>
+<td><code dir="auto">−5 to 20 points</code></td>
+<td></td>
+<td>The spacing between letters.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.line</code></td>
+<td><code dir="auto">6–160 points</code></td>
+<td></td>
+<td>The line height.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.upper</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, the text is shown in capitals.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.lines</code></td>
+<td><code dir="auto">integer 1–50</code></td>
+<td></td>
+<td>The most lines to show before the text is cut off with an ellipsis.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.tabular</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, every digit has the same width, and the label is treated as a figure: unless it has lines or fit, it stays on one line and the labels beside it give way.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.fit</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, the text shrinks so that it fits on one line.</td>
+</tr>
+<tr>
+<td><code dir="auto">anim</code></td>
+<td><code dir="auto">Anim | Anim[] ≤4</code></td>
+<td></td>
+<td>Animations that play when it first appears, and again whenever their key changes.</td>
+</tr>
+<tr>
+<td><code dir="auto">link</code></td>
+<td><code dir="auto">Link</code></td>
+<td></td>
+<td>The screen to open when it’s tapped.</td>
+</tr>
+<tr>
+<td><code dir="auto">on</code></td>
+<td><code dir="auto">Event</code></td>
+<td></td>
+<td>In a code screen, tapping the box runs the code again with this event.</td>
+</tr>
+<tr>
+<td><code dir="auto">hold</code></td>
+<td><code dir="auto">Event</code></td>
+<td></td>
+<td>In a code screen, pressing and holding the box runs the code again with this event.</td>
+</tr>
+<tr>
+<td><code dir="auto">act</code></td>
+<td><code dir="auto">Action</code></td>
+<td></td>
+<td>The action the app performs when the box is tapped.</td>
+</tr>
+<tr>
+<td><code dir="auto">a11y</code></td>
+<td><code dir="auto">text ≤120</code></td>
+<td></td>
+<td>The text VoiceOver reads for it.</td>
+</tr>
+</tbody>
+</table>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="json"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"type"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">label</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"text"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">{spent.thisMonth}</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"style"</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"size"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">34</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"weight"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">800</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"tabular"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#FF6A83;--1:#A24848">true</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{  &quot;type&quot;: &quot;label&quot;,  &quot;text&quot;: &quot;{spent.thisMonth}&quot;,  &quot;style&quot;: {    &quot;size&quot;: 34,    &quot;weight&quot;: 800,    &quot;tabular&quot;: true  }}"><div></div></button></div></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="art">art</h2><a class="sl-anchor-link" href="#art"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “art”</span></a></div>
+<p>A vector drawing scaled to its width, for illustrations, mascots and icons. Don’t use emoji.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">view</code></td>
+<td><code dir="auto">[width, height]</code></td>
+<td>required</td>
+<td>The coordinate system the drawing uses.</td>
+</tr>
+<tr>
+<td><code dir="auto">items</code></td>
+<td><code dir="auto">ArtItem[] ≤800</code></td>
+<td></td>
+<td>The pieces of the drawing, from back to front.</td>
+</tr>
+<tr>
+<td><code dir="auto">grads</code></td>
+<td><code dir="auto">ArtGradient[] ≤12</code></td>
+<td></td>
+<td>Gradients that the pieces can use.</td>
+</tr>
+<tr>
+<td><code dir="auto">w</code></td>
+<td><code dir="auto">Size</code></td>
+<td></td>
+<td>The drawing’s width, which defaults to the full width available.</td>
+</tr>
+<tr>
+<td><code dir="auto">style</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>The box’s layout and appearance.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.dir</code></td>
+<td><code dir="auto">"column" | "row"</code></td>
+<td><code dir="auto">"column"</code></td>
+<td>Whether children are laid out in a column or in a row.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.align</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "stretch"</code></td>
+<td></td>
+<td>How children are aligned on the cross axis. Rows default to “center” and columns to “stretch”.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.justify</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "between" | "around" | "evenly"</code></td>
+<td></td>
+<td>How children are spaced along the main axis.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.wrap</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, children that don’t fit move onto a new line.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.gap</code></td>
+<td><code dir="auto">0–200 points</code></td>
+<td></td>
+<td>The space between children.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.pad</code></td>
+<td><code dir="auto">Space</code></td>
+<td></td>
+<td>The space between the box’s edge and its children.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.margin</code></td>
+<td><code dir="auto">Space</code></td>
+<td></td>
+<td>The space outside the box’s edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.w</code></td>
+<td><code dir="auto">Size</code></td>
+<td></td>
+<td>The box’s width. If you leave it out, the box takes the width its contents and its parent give it.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.h</code></td>
+<td><code dir="auto">Size</code></td>
+<td></td>
+<td>The box’s height. If you leave it out, the box is as tall as its contents.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.minH</code></td>
+<td><code dir="auto">0–2000 points</code></td>
+<td></td>
+<td>The smallest height the box can have.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.maxW</code></td>
+<td><code dir="auto">0–2000 points</code></td>
+<td></td>
+<td>The largest width the box can have.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.flex</code></td>
+<td><code dir="auto">0–12</code></td>
+<td></td>
+<td>How much of the parent’s free space the box takes, relative to its siblings.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.aspect</code></td>
+<td><code dir="auto">0.05–20</code></td>
+<td></td>
+<td>The ratio of width to height.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.self</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "stretch"</code></td>
+<td></td>
+<td>Overrides the parent’s align setting for this box only.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.bg</code></td>
+<td><code dir="auto">Fill</code></td>
+<td></td>
+<td>The box’s background.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.radius</code></td>
+<td><code dir="auto">0–999 | [tl, tr, br, bl]</code></td>
+<td></td>
+<td>The corner radius; 999 turns the box into a pill or a circle.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>A border around the box.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border.w</code></td>
+<td><code dir="auto">0–20</code></td>
+<td>required</td>
+<td>The width of the border.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border.color</code></td>
+<td><code dir="auto">colour</code></td>
+<td>required</td>
+<td>The colour of the border.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>A shadow under the box.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.color</code></td>
+<td><code dir="auto">colour</code></td>
+<td></td>
+<td>The colour of the shadow.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.y</code></td>
+<td><code dir="auto">−40 to 40</code></td>
+<td></td>
+<td>How far below the box the shadow falls.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.blur</code></td>
+<td><code dir="auto">0–60</code></td>
+<td></td>
+<td>How soft the shadow’s edge is.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.opacity</code></td>
+<td><code dir="auto">0–1</code></td>
+<td></td>
+<td>How dark the shadow is, from 0 for invisible to 1 for solid.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.opacity</code></td>
+<td><code dir="auto">0–1</code></td>
+<td></td>
+<td>How opaque the box and its children are, from 0 for invisible to 1 for solid.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>Takes the box out of the normal flow and positions it over its parent.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.top</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s top edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.right</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s right edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.bottom</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s bottom edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.left</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s left edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.z</code></td>
+<td><code dir="auto">−10 to 10</code></td>
+<td></td>
+<td>The stacking order among overlapping boxes.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.clip</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, anything that extends past the box’s edges is hidden.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.rotate</code></td>
+<td><code dir="auto">−360 to 360 degrees</code></td>
+<td></td>
+<td>How far the box is turned, in degrees clockwise.</td>
+</tr>
+<tr>
+<td><code dir="auto">anim</code></td>
+<td><code dir="auto">Anim | Anim[] ≤4</code></td>
+<td></td>
+<td>Animations that play when it first appears, and again whenever their key changes.</td>
+</tr>
+<tr>
+<td><code dir="auto">link</code></td>
+<td><code dir="auto">Link</code></td>
+<td></td>
+<td>The screen to open when it’s tapped.</td>
+</tr>
+<tr>
+<td><code dir="auto">on</code></td>
+<td><code dir="auto">Event</code></td>
+<td></td>
+<td>In a code screen, tapping the box runs the code again with this event.</td>
+</tr>
+<tr>
+<td><code dir="auto">hold</code></td>
+<td><code dir="auto">Event</code></td>
+<td></td>
+<td>In a code screen, pressing and holding the box runs the code again with this event.</td>
+</tr>
+<tr>
+<td><code dir="auto">act</code></td>
+<td><code dir="auto">Action</code></td>
+<td></td>
+<td>The action the app performs when the box is tapped.</td>
+</tr>
+<tr>
+<td><code dir="auto">a11y</code></td>
+<td><code dir="auto">text ≤120</code></td>
+<td></td>
+<td>The text VoiceOver reads for it.</td>
+</tr>
+</tbody>
+</table>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="json"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"type"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">art</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"view"</span><span style="--0:#D6DEEB;--1:#403F53">: [</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#F78C6C;--1:#AA0982">24</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#F78C6C;--1:#AA0982">24</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">],</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"w"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">20</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#7FDBCA;--1:#096E72">"items"</span><span style="--0:#D6DEEB;--1:#403F53">: [</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#7FDBCA;--1:#096E72">"k"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">circle</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#7FDBCA;--1:#096E72">"cx"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">12</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#7FDBCA;--1:#096E72">"cy"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">12</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#7FDBCA;--1:#096E72">"r"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">10</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">      </span><span style="--0:#7FDBCA;--1:#096E72">"fill"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">accent</span><span style="--0:#D9F5DD;--1:#111111">"</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">  </span></span><span style="--0:#D6DEEB;--1:#403F53">]</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{  &quot;type&quot;: &quot;art&quot;,  &quot;view&quot;: [    24,    24  ],  &quot;w&quot;: 20,  &quot;items&quot;: [    {      &quot;k&quot;: &quot;circle&quot;,      &quot;cx&quot;: 12,      &quot;cy&quot;: 12,      &quot;r&quot;: 10,      &quot;fill&quot;: &quot;accent&quot;    }  ]}"><div></div></button></div></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="scroll">scroll</h2><a class="sl-anchor-link" href="#scroll"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “scroll”</span></a></div>
+<p>A row of children that scrolls sideways.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">gap</code></td>
+<td><code dir="auto">0–100</code></td>
+<td></td>
+<td>The space between children.</td>
+</tr>
+<tr>
+<td><code dir="auto">pad</code></td>
+<td><code dir="auto">0–100</code></td>
+<td></td>
+<td>The space before the first child and after the last.</td>
+</tr>
+<tr>
+<td><code dir="auto">children</code></td>
+<td><code dir="auto">Node[]</code></td>
+<td></td>
+<td>The nodes inside it.</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h2"><h2 id="field">field</h2><a class="sl-anchor-link" href="#field"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “field”</span></a></div>
+<p>A text box. Each time its text changes, the code runs again with the event, whose value is the new text. Code screens only.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">event</code></td>
+<td><code dir="auto">EventName</code></td>
+<td>required</td>
+<td>The name of the event sent to on() when the text changes.</td>
+</tr>
+<tr>
+<td><code dir="auto">value</code></td>
+<td><code dir="auto">text ≤120</code></td>
+<td></td>
+<td>The text in the box, usually kept in the screen’s state.</td>
+</tr>
+<tr>
+<td><code dir="auto">placeholder</code></td>
+<td><code dir="auto">text ≤60</code></td>
+<td></td>
+<td>Text shown in the box while it’s empty.</td>
+</tr>
+<tr>
+<td><code dir="auto">style</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>The box’s layout and appearance.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.dir</code></td>
+<td><code dir="auto">"column" | "row"</code></td>
+<td><code dir="auto">"column"</code></td>
+<td>Whether children are laid out in a column or in a row.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.align</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "stretch"</code></td>
+<td></td>
+<td>How children are aligned on the cross axis. Rows default to “center” and columns to “stretch”.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.justify</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "between" | "around" | "evenly"</code></td>
+<td></td>
+<td>How children are spaced along the main axis.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.wrap</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, children that don’t fit move onto a new line.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.gap</code></td>
+<td><code dir="auto">0–200 points</code></td>
+<td></td>
+<td>The space between children.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.pad</code></td>
+<td><code dir="auto">Space</code></td>
+<td></td>
+<td>The space between the box’s edge and its children.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.margin</code></td>
+<td><code dir="auto">Space</code></td>
+<td></td>
+<td>The space outside the box’s edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.w</code></td>
+<td><code dir="auto">Size</code></td>
+<td></td>
+<td>The box’s width. If you leave it out, the box takes the width its contents and its parent give it.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.h</code></td>
+<td><code dir="auto">Size</code></td>
+<td></td>
+<td>The box’s height. If you leave it out, the box is as tall as its contents.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.minH</code></td>
+<td><code dir="auto">0–2000 points</code></td>
+<td></td>
+<td>The smallest height the box can have.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.maxW</code></td>
+<td><code dir="auto">0–2000 points</code></td>
+<td></td>
+<td>The largest width the box can have.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.flex</code></td>
+<td><code dir="auto">0–12</code></td>
+<td></td>
+<td>How much of the parent’s free space the box takes, relative to its siblings.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.aspect</code></td>
+<td><code dir="auto">0.05–20</code></td>
+<td></td>
+<td>The ratio of width to height.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.self</code></td>
+<td><code dir="auto">"start" | "center" | "end" | "stretch"</code></td>
+<td></td>
+<td>Overrides the parent’s align setting for this box only.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.bg</code></td>
+<td><code dir="auto">Fill</code></td>
+<td></td>
+<td>The box’s background.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.radius</code></td>
+<td><code dir="auto">0–999 | [tl, tr, br, bl]</code></td>
+<td></td>
+<td>The corner radius; 999 turns the box into a pill or a circle.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>A border around the box.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border.w</code></td>
+<td><code dir="auto">0–20</code></td>
+<td>required</td>
+<td>The width of the border.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.border.color</code></td>
+<td><code dir="auto">colour</code></td>
+<td>required</td>
+<td>The colour of the border.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>A shadow under the box.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.color</code></td>
+<td><code dir="auto">colour</code></td>
+<td></td>
+<td>The colour of the shadow.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.y</code></td>
+<td><code dir="auto">−40 to 40</code></td>
+<td></td>
+<td>How far below the box the shadow falls.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.blur</code></td>
+<td><code dir="auto">0–60</code></td>
+<td></td>
+<td>How soft the shadow’s edge is.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.shadow.opacity</code></td>
+<td><code dir="auto">0–1</code></td>
+<td></td>
+<td>How dark the shadow is, from 0 for invisible to 1 for solid.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.opacity</code></td>
+<td><code dir="auto">0–1</code></td>
+<td></td>
+<td>How opaque the box and its children are, from 0 for invisible to 1 for solid.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>Takes the box out of the normal flow and positions it over its parent.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.top</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s top edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.right</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s right edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.bottom</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s bottom edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.abs.left</code></td>
+<td><code dir="auto">−2000 to 2000</code></td>
+<td></td>
+<td>The distance from the parent’s left edge.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.z</code></td>
+<td><code dir="auto">−10 to 10</code></td>
+<td></td>
+<td>The stacking order among overlapping boxes.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.clip</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, anything that extends past the box’s edges is hidden.</td>
+</tr>
+<tr>
+<td><code dir="auto">style.rotate</code></td>
+<td><code dir="auto">−360 to 360 degrees</code></td>
+<td></td>
+<td>How far the box is turned, in degrees clockwise.</td>
+</tr>
+<tr>
+<td><code dir="auto">label</code></td>
+<td><code dir="auto">object</code></td>
+<td></td>
+<td>The text’s appearance.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.size</code></td>
+<td><code dir="auto">6–120 points</code></td>
+<td></td>
+<td>The size of the text.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.weight</code></td>
+<td><code dir="auto">400 | 500 | 600 | 700 | 800</code></td>
+<td></td>
+<td>How heavy the text is, from 400 for regular to 800 for extra bold.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.color</code></td>
+<td><code dir="auto">colour</code></td>
+<td></td>
+<td>The colour of the text.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.font</code></td>
+<td><code dir="auto">"theme" | "poster" | "system" | "rounded" | "serif" | "mono"</code></td>
+<td></td>
+<td>The typeface; “theme” uses the theme’s own font.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.align</code></td>
+<td><code dir="auto">"left" | "center" | "right"</code></td>
+<td></td>
+<td>How the text is aligned.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.italic</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, the text is set in italics.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.track</code></td>
+<td><code dir="auto">−5 to 20 points</code></td>
+<td></td>
+<td>The spacing between letters.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.line</code></td>
+<td><code dir="auto">6–160 points</code></td>
+<td></td>
+<td>The line height.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.upper</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, the text is shown in capitals.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.lines</code></td>
+<td><code dir="auto">integer 1–50</code></td>
+<td></td>
+<td>The most lines to show before the text is cut off with an ellipsis.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.tabular</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, every digit has the same width, and the label is treated as a figure: unless it has lines or fit, it stays on one line and the labels beside it give way.</td>
+</tr>
+<tr>
+<td><code dir="auto">label.fit</code></td>
+<td><code dir="auto">true | false</code></td>
+<td></td>
+<td>If true, the text shrinks so that it fits on one line.</td>
+</tr>
+</tbody>
+</table>
+</div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3></div></footer></div></div></main></div></div></div></div></body></html>
