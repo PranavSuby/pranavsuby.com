@@ -291,6 +291,10 @@ a.app-card:hover { transform: rotate(0deg) translateY(-3px); box-shadow: 6px 8px
    A row that isn't full is centered, cards don't stretch. */
 main.home { max-width: none; padding: clamp(20px, 1.3vw, 32px) clamp(1rem, 4vw, 6rem) 16px; }
 @media (min-width: 601px) { main.home { padding-left: max(5.75rem, 4vw); } }
+/* The footer sits at the bottom of the screen, or below the cards when the page scrolls */
+body:has(> main.home) { display: flex; flex-direction: column; min-height: 100dvh; }
+main.home { width: 100%; box-sizing: border-box; }
+main.home + footer { margin-top: auto; padding-bottom: 20px; }
 @media (min-width: 601px) { main.home + footer { padding-left: max(5.75rem, 4vw); padding-right: clamp(1rem, 4vw, 6rem); } }
 @media (max-width: 600px) { main.home { padding-left: 2.75rem; } }
 .home .home-head { margin-bottom: clamp(20px, 1.2vw, 30px); }
