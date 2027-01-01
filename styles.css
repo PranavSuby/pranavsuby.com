@@ -272,9 +272,9 @@ a.app-card:hover { transform: rotate(0deg) translateY(-3px); box-shadow: 6px 8px
   cursor: default;
   border-style: dashed;
   box-shadow: none;
-  opacity: 0.55;
-  filter: grayscale(1);
+  border-color: color-mix(in srgb, var(--ink) 55%, transparent);
 }
+.app-card.soon > :not(a) { opacity: 0.55; filter: grayscale(1); }   /* the privacy link stays readable */
 .app-icon-draw { color: var(--ink-soft); border-radius: 0; }
 .app-soon {
   margin: 0.4rem 0 0;
@@ -324,6 +324,7 @@ main.home { max-width: none; padding: clamp(20px, 1.3vw, 32px) clamp(1rem, 4vw, 
 .app-hero h1 { font-size: clamp(3.5rem, 10vw, 5.5rem); margin: 0; }
 .app-hero-tag { font-size: 1.5rem; margin: 0.25rem 0 0; }
 .app-hero-meta { color: var(--ink-soft); margin: 0 0 1rem; }
+.app-hero-privacy { margin: 0.5rem 0 0; }
 
 .appstore-badge {
   display: inline-flex;
