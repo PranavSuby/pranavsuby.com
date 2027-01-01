@@ -287,6 +287,22 @@ a.app-card:hover { transform: rotate(0deg) translateY(-3px); box-shadow: 6px 8px
   transform: rotate(-3deg);
 }
 
+/* Home uses the whole width: up to four cards in a row, and everything grows with the screen */
+main.home { max-width: none; padding-right: clamp(1rem, 4vw, 6rem); }
+@media (min-width: 601px) { main.home { padding-left: max(5.75rem, 4vw); } }
+.home .home-head h1 { font-size: clamp(3.5rem, 7.5vw, 190px); }
+.home .home-head .tag { font-size: clamp(1.4rem, 1.5vw, 38px); }
+.home .underline-scribble { width: clamp(200px, 22vw, 560px); }
+.home .apps { grid-template-columns: repeat(auto-fit, minmax(max(17rem, 21%), 1fr)); gap: clamp(1.75rem, 2.5vw, 64px); }
+@media (max-width: 600px) { .home .apps { grid-template-columns: 1fr; } }
+.home .app-card { padding: clamp(2rem, 3vw, 76px) clamp(1.25rem, 2vw, 52px); }
+.home .app-icon { width: clamp(96px, 10vw, 260px); height: clamp(96px, 10vw, 260px); border-radius: 23%; }
+.home .app-icon-draw { border-radius: 0; }
+.home .app-card h2 { font-size: clamp(2.6rem, 4vw, 104px); }
+.home :is(.app-sub, .app-blurb, .app-more) { font-size: clamp(1.25rem, 1.6vw, 42px); line-height: 1.35; }
+.home .app-soon { font-size: clamp(1.5rem, 1.8vw, 46px); line-height: 1.3; margin-top: .3em; }
+.home .app-blurb { margin: .6em 0 .8em; text-wrap: balance; }
+
 /* ---------- App page (Stamp'd) ---------- */
 .app-page {
   max-width: 64rem;
